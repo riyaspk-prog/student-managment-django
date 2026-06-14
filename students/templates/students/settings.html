@@ -1,0 +1,18 @@
+{% extends 'students/base.html' %}
+
+{% block title %}System Configurations{% endblock %}
+{% block active_sett %}active{% endblock %}
+
+{% block content %}
+<div class="container mb-5">
+    <div class="glass-card p-5">
+        <h2 class="fw-bold"><i class="fa-solid fa-gears text-info me-2"></i>System Settings Panel</h2>
+        <p class="text-white-50">Manage administrative configurations, security credentials, and baseline system attributes.</p>
+        <hr class="border-white opacity-10 my-4">
+        <div class="p-5 text-center text-white-50 border border-secondary border-opacity-25 rounded-4 bg-black bg-opacity-20">
+            <i class="fa-solid fa-shield-halved display-4 mb-3 text-warning opacity-50"></i>
+            <p class="m-0">Administrative overrides are securely initialized in read/write block operations.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
